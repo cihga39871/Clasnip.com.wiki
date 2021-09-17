@@ -1,7 +1,9 @@
+----------------
+
 **This is an announcement for an upcoming Clasnip server maintenance on September 30, 2021. The maintenance may take up to 48 hours.**
 
+----------------
 
-# [Clasnip.com](http://www.clasnip.com)
 Closely-related microorganism classification based on SNPs &amp; multilocus sequencing typing (MLST).
 
 The GitHub page is for technical supports. To start a new classification analysis, please move to [Clasnip.com](http://www.clasnip.com).
