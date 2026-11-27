@@ -8,3 +8,9 @@ The GitHub page is for technical supports. To start a new classification analysi
 If you have feature requests or any suggestions, please feel free to search and create a new issue **[here](https://github.com/cihga39871/Clasnip.com/issues)**.
 
 If you found bugs, please report an issue **[here](https://github.com/cihga39871/Clasnip.com/issues)** with details, such as job ID, procedures to reproduce it, the database and query sequences, analysis time, etc..
+
+### Contributors
+
+- Dr. Jiacheng Chuan (Canadian Food Inspection Agency)
+- Dr. Wen Chen (Agriculture and Agri-Food Canada)
+- Dr. Sean Li (Canadian Food Inspection Agency)
