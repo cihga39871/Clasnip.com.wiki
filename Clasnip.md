@@ -12,5 +12,5 @@ If you found bugs, please report an issue **[here](https://github.com/cihga39871
 ### Contributors
 
 - Dr. Jiacheng Chuan (Canadian Food Inspection Agency)
+- Dr. Xiang (Sean) Li (Canadian Food Inspection Agency)
 - Dr. Wen Chen (Agriculture and Agri-Food Canada)
-- Dr. Sean Li (Canadian Food Inspection Agency)
